@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KB Bhineka Tunggal Ika — Kelompok Bermain Ramah Anak</title>
+  <meta name="description" content="KB Bhineka Tunggal Ika, kelompok bermain tempat anak belajar sambil bermain dengan penuh kasih sayang. Lihat jadwal, dokumen, dan cara daftar, lalu chat WhatsApp." />
+  <meta name="theme-color" content="#8FD3F4" />
+
+  <!-- Tampil saat dibagikan (WhatsApp, Facebook, dll.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="KB Bhineka Tunggal Ika" />
+  <meta property="og:title" content="KB Bhineka Tunggal Ika — Kelompok Bermain Ramah Anak" />
+  <meta property="og:description" content="Tempat anak belajar sambil bermain dengan penuh kasih sayang. Lihat informasi pendaftaran dan chat WhatsApp." />
+
+  <link rel="icon" type="image/svg+xml" href="/img/logo-sekolah.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <img class="logo-dot" src="img/logo-sekolah.svg" alt="Logo Tut Wuri Handayani" />
+      <span class="header-name">KB Bhineka Tunggal Ika</span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Sambutan">
+    <img id="hero-photo" class="hero-photo" src="img/placeholder.svg" alt="Anak-anak KB Bhineka Tunggal Ika sedang bermain bersama" fetchpriority="high" />
+    <div class="hero-overlay">
+      <h1>KB Bhineka Tunggal Ika</h1>
+      <p id="tagline">Tempat anak belajar sambil bermain, dengan penuh kasih sayang</p>
+    </div>
+  </section>
+
+  <main id="konten">
+    <!-- Profil -->
+    <section class="section" id="profil" aria-labelledby="judul-profil">
+      <h2 id="judul-profil">Tentang Kami</h2>
+      <div class="profil-wrap">
+        <img class="section-photo" id="profil-foto" src="img/placeholder.svg" alt="Suasana kelas KB Bhineka Tunggal Ika" />
+        <p id="profil-teks"></p>
+      </div>
+    </section>
+
+    <!-- Berita Acara -->
+    <section class="section" id="cara-belajar" aria-labelledby="judul-berita">
+      <h2 id="judul-berita">Berita Acara</h2>
+      <div class="berita-list" id="kegiatan-grid">
+        <p class="load-message">Memuat berita kegiatan...</p>
+      </div>
+    </section>
+
+    <!-- Galeri -->
+    <section class="section" id="galeri" aria-labelledby="judul-galeri">
+      <h2 id="judul-galeri">Kegiatan Kami</h2>
+      <div class="galeri-grid" id="galeri-grid">
+        <p class="load-message">Memuat galeri...</p>
+      </div>
+    </section>
+
+    <!-- Guru & Staff -->
+    <section class="section" id="guru" aria-labelledby="judul-guru">
+      <h2 id="judul-guru">Guru &amp; Staff Kami</h2>
+      <div class="guru-grid" id="guru-grid">
+        <p class="load-message">Memuat data guru &amp; staff...</p>
+      </div>
+    </section>
+
+    <!-- Pertanyaan yang Sering Diajukan -->
+    <section class="section" id="faq" aria-labelledby="judul-faq">
+      <h2 id="judul-faq">Pertanyaan yang Sering Diajukan</h2>
+      <div class="faq-list" id="faq-list">
+        <p class="load-message">Memuat pertanyaan...</p>
+      </div>
+      <p class="faq-catatan">Ada pertanyaan lain ? Chat WhatsApp.</p>
+    </section>
+
+    <!-- Informasi Pendaftaran -->
+    <section class="section" id="info" aria-labelledby="judul-info">
+      <h2 id="judul-info">Informasi Pendaftaran</h2>
+      <div class="info-grid" id="info-grid"></div>
+
+      <div class="info-block cara-daftar">
+        <a class="wa-button-big" id="wa-cta" href="#" target="_blank" rel="noopener" hidden>💬 Chat WA untuk Daftar</a>
+      </div>
+    </section>
+
+    <!-- Lokasi & Kontak -->
+    <section class="section" id="kontak" aria-labelledby="judul-kontak">
+      <h2 id="judul-kontak">Lokasi &amp; Kontak</h2>
+      <p class="alamat" id="alamat-text">
+        Jl. Contoh Alamat No. 123, Desa Contoh, Kecamatan Contoh, Kabupaten Contoh
+      </p>
+      <div class="maps-wrap">
+        <iframe
+          id="maps-frame"
+          title="Peta lokasi KB Bhineka Tunggal Ika"
+          src="https://maps.google.com/maps?q=KB%20Bhineka%20Tunggal%20Ika&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+      <a class="phone-link" id="phone-link" href="#">
+        📞 Memuat nomor...
+      </a>
+      <p class="jam" id="jam-text">Senin – Jumat, 07.30 – 11.00</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>KB Bhineka Tunggal Ika © <span id="tahun"></span></p>
+  </footer>
+
+  <!-- Tombol WhatsApp mengambang -->
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+      <path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
+    </svg>
+    <span>Chat WhatsApp</span>
+  </a>
+
+  <!-- Lightbox galeri -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto diperbesar" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Tutup foto">✕</button>
+    <img id="lightboxImg" src="img/placeholder.svg" alt="Foto kegiatan diperbesar" />
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
